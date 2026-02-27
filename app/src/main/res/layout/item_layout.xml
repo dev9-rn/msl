@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:clickable="true"
+        android:id="@+id/parent"
+        android:orientation="horizontal"
+        android:padding="8dp">
+
+        <TextView
+            android:id="@+id/tvEntryId"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="Dummy Text"
+            android:textAppearance="?android:attr/textAppearanceSmall" />
+
+        <View
+            android:id="@+id/div"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="8dp"
+            android:layout_toEndOf="@id/tvEntryId"
+            android:elevation="50dp"
+            android:background="@color/color_black" />
+
+        <TextView
+            android:id="@+id/tvListCompanyName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/div"
+            android:ems="8"
+            android:text="Dummy Text"
+            android:textAppearance="?android:attr/textAppearanceMedium"
+            android:textColor="@color/color_black2"
+            android:textStyle="bold"
+            tools:ignore="TextViewEdits" />
+
+        <TextView
+            android:id="@+id/salesCallStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignStart="@id/tvListCompanyName"
+            android:layout_below="@id/tvListCompanyName"
+            android:layout_marginTop="8dp"
+            android:text="Dummy Data"
+            android:textColor="@color/colorMaterilaColor" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
+
+

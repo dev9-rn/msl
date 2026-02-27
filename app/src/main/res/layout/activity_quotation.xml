@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.scube.msl.activities.QuotationActivity">
+
+    <include layout="@layout/toolbar" />
+
+    <TextView
+        android:id="@+id/tvReferenceId"
+        android:layout_width="match_parent"
+        android:layout_height="28dp"
+        android:background="#a0000000"
+        android:fontFamily="sans-serif-light"
+        android:gravity="center"
+        android:text="@string/reference_loading_title"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fadeScrollbars="false">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/spinner_title"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+
+            <Spinner
+                android:id="@+id/spinnerProductList"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_marginBottom="8dp"
+                android:layout_toRightOf="@id/tv1" />
+
+            <EditText
+                android:id="@+id/etQuoDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/spinnerProductList"
+                android:layout_marginBottom="8dp"
+                android:focusableInTouchMode="false"
+                android:hint="@string/quo_date_title"
+                android:inputType="date" />
+
+            <EditText
+                android:id="@+id/etTo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etQuoDate"
+                android:layout_marginBottom="8dp"
+                android:hint="@string/to_title"
+                android:inputType="textMultiLine" />
+
+            <EditText
+                android:id="@+id/etAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etTo"
+                android:layout_marginBottom="8dp"
+                android:hint="@string/address_title"
+                android:inputType="textMultiLine" />
+
+            <EditText
+                android:id="@+id/etAttn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etAddress"
+                android:layout_marginBottom="8dp"
+                android:hint="@string/attn_title"
+                android:inputType="textMultiLine" />
+
+            <EditText
+                android:id="@+id/etSubject"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etAttn"
+                android:layout_marginBottom="16dp"
+                android:hint="@string/hint_subject"
+                android:inputType="text" />
+
+            <TextView
+                android:id="@+id/tvChooseProducts"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/etSubject"
+                android:layout_marginBottom="8dp"
+                android:text="@string/choose_products"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@color/primaryDarker"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvChooseProducts"
+                android:layout_marginBottom="8dp"
+                android:animateLayoutChanges="true"
+                android:orientation="vertical"></LinearLayout>
+
+            <TextView
+                android:id="@+id/tvTerms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/fragment_container"
+                android:layout_marginBottom="8dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/terms"
+                android:textAppearance="?android:attr/textAppearanceSmall"
+                android:textColor="@color/primaryDarker"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvExcise"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvTerms"
+                android:layout_marginRight="28dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/excise"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+
+            <EditText
+                android:id="@+id/etExcise"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/tvTerms"
+                android:layout_marginBottom="8dp"
+                android:layout_toRightOf="@id/tvExcise"
+                android:hint="@string/excise_value"
+                android:inputType="text" />
+
+            <TextView
+                android:id="@+id/tvTaxes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etExcise"
+                android:layout_marginRight="32dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/taxes"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+
+            <EditText
+                android:id="@+id/etTaxes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etExcise"
+                android:layout_marginBottom="8dp"
+                android:layout_toRightOf="@id/tvTaxes"
+                android:inputType="text"
+                android:text="@string/tax_value" />
+
+            <TextView
+                android:id="@+id/tvDelivery"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etTaxes"
+                android:layout_marginRight="17dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/delivery_title"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+
+            <EditText
+                android:id="@+id/etDelivery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etTaxes"
+                android:layout_marginBottom="8dp"
+                android:layout_toRightOf="@id/tvDelivery"
+                android:inputType="text"
+                android:text="@string/delivery_text" />
+
+            <TextView
+                android:id="@+id/tvPayment"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etDelivery"
+                android:layout_marginRight="8dp"
+                android:layout_marginTop="8dp"
+                android:text="@string/payment_title"
+                android:textAppearance="?android:attr/textAppearanceMedium" />
+
+            <EditText
+                android:id="@+id/etPayment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etDelivery"
+                android:layout_marginBottom="8dp"
+                android:layout_toRightOf="@id/tvPayment"
+                android:inputType="text"
+                android:text="@string/payment_text" />
+
+            <CheckBox
+                android:id="@+id/cbFreight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/etPayment"
+                android:layout_marginBottom="8dp"
+                android:checked="true"
+                android:text="@string/freight_applicable" />
+
+            <Button
+                android:id="@+id/btnPreview"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/cbFreight"
+                android:text="Preview"
+                android:textColor="@android:color/white" />
+        </RelativeLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/grey"
+        android:orientation="vertical"
+        tools:context="com.scube.msl.activities.RegisterNewQueryActivity">
+
+
+        <include
+            android:id="@+id/includeToolbar"
+            layout="@layout/toolbar" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <include
+                    android:id="@+id/include_form_part_one"
+                    layout="@layout/query_form_part_one"
+                    android:animateLayoutChanges="true" />
+
+                <include
+                    android:id="@+id/include_form_part_two"
+                    layout="@layout/query_form_part_two"
+                    android:animateLayoutChanges="true" />
+
+            </RelativeLayout>
+        </ScrollView>
+    </LinearLayout>
+</layout>

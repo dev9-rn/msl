@@ -1,0 +1,335 @@
+<resources>
+    <string name="app_name">MSL</string>
+    <string name="ap_id">MSL-</string>
+    <string name="pdf_name"></string>
+    <string name="select_audio_file_title">Select Audio File</string>
+    <string name="company_name_title">Customer company name *</string>
+    <string name="location_title">Location *</string>
+    <string name="contact_number">Contact number *</string>
+    <string name="date_title">Date of visit *</string>
+    <string name="btn_submit_text">Submit</string>
+    <string name="btn_clear_text">Clear</string>
+    <string name="reference_loading_title">Loading Reference number…</string>
+    <string name="delivery_text">3–4 weeks</string>
+    <string name="delivery_title">Delivery*</string>
+    <string name="search_product">Search Product *</string>
+    <string name="payment_title">Payment*</string>
+    <string name="container">Container</string>
+    <string name="attn_title">Attn</string>
+    <string name="payment_text">50% Advance</string>
+    <string name="excise">Excise</string>
+    <string name="taxes">Taxes*</string>
+    <string name="email_hint">Enter email here</string>
+    <string name="toolbar_title">Order Booking</string>
+    <string name="no_entries">You don\'t have any entries yet!</string>
+    <string name="toolbar_list">All entries</string>
+    <string name="action_search">Search entries</string>
+    <string name="update">Update</string>
+    <string name="updated_app">Congratulations!!! You are using latest version of the app</string>
+    <string name="contact_email">Contact person email id</string>
+    <string name="search_hint">Search by name or date…</string>
+    <string name="email_body">Body</string>
+    <string name="email_subject">Subject</string>
+    <string name="all_quotation">All Quotations</string>
+    <string name="comma_separator">Separate multiple emails using comma ( , )</string>
+    <string name="search_quotation">Search by ID, Name or Date…</string>
+    <string name="dialog_title">Entry added successfully</string>
+    <string name="tax_value">5% VAT Will be extra</string>
+    <string name="excise_value">(optional)</string>
+    <string name="spinner_title">Select Product</string>
+    <string name="quo_date_title">Date*</string>
+    <string name="client_name">Customer Name *</string>
+    <string name="to_title">To*</string>
+    <string name="cc_title">Cc</string>
+    <string name="address_title">Address*</string>
+    <string name="billing_address_title">Billing Address*</string>
+    <string name="delivery_address_title">Delivery Address*</string>
+    <string name="send_email">Send Email</string>
+    <string name="freight_applicable">Freight charges will be applicable</string>
+    <string name="choose_products">Choose Products</string>
+    <string name="terms">Terms &amp; Conditions</string>
+    <string name="camera">Camera</string>
+    <string name="refresh">Refresh</string>
+    <string name="new_complaint">New complaint</string>
+    <string name="sample_collected">Sample collected</string>
+    <string name="upload_images">Upload images</string>
+    <string name="pickgallery">Select source</string>
+    <string name="all_complaints">All Complaints</string>
+    <string name="uploaded_images">Uploaded images</string>
+    <string name="intial_name_comp">MSL-COM-</string>
+    <string name="intial_name_query">MSL-PQR-</string>
+    <string name="title_query">New Product Query</string>
+    <string name="toolbar_title_expense">Daily Expenses</string>
+    <string name="initial_name_entry">OD-</string>
+    <string name="close">close</string>
+    <string name="fetch_complaints_progress">Updating complaint list…</string>
+    <string name="fetching_complaint_id">Fetching complaint id…</string>
+    <string name="empty_field_error">This field is required!</string>
+    <string name="generic_error_message">Some error occurred! Please try again.</string>
+    <string name="opengallery">Gallery</string>
+    <string name="next">Next</string>
+    <string name="normal">Normal</string>
+    <string name="high">High</string>
+    <string name="urgent">Urgent</string>
+    <string name="back">back</string>
+    <string name="save">Save</string>
+    <string name="delivery_schedule">Delivery Schedule</string>
+    <string-array name="packate_size_grease">
+        <!--<item>Select Packate Size</item>-->
+        <item>0.5 kg</item>
+        <item>1 kg</item>
+        <item>2 kg</item>
+        <item>3 kg</item>
+        <item>5 kg</item>
+    </string-array>
+    <string-array name="outdoor_payment_category">
+        <item>Select payment Category</item>
+        <item>AAA (Advance)</item>
+        <item>AA  (Against Delivery)</item>
+        <item>A   (Against PDC)</item>
+        <item>B   (0&#45;30 days)</item>
+        <item>C   (30&#45;60 days)</item>
+        <item>D   (60&#45;90 days)</item>
+        <item>E   (90&#45;120 days)</item>
+    </string-array>
+    <string-array name="mode_of_delivery">
+        <item>Select Delivery Mode</item>
+        <item>Door Delivery</item>
+        <item>Godown</item>
+    </string-array>
+    <string-array name="f_charges">
+        <item>Select Freight Charges</item>
+        <item>Paid</item>
+        <item>To pay</item>
+    </string-array>
+    <string-array name="recommended_action">
+        <item>Replacement</item>
+        <item>Return</item>
+        <item>Testing</item>
+        <item>Visit by tech</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="camera_action">
+        <item>Gallery</item>
+        <item>Camera</item>
+    </string-array>
+    <string-array name="complaint_nature">
+        <item>Product defect</item>
+        <item>Packing defect</item>
+        <item>Commercial issue</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="order_booking_payment_category">
+        <item>Select payment Category</item>
+        <item>AAA (Advance)</item>
+        <item>A (0&#45;7 Days)</item>
+        <item>B (7&#45;15 Days)</item>
+        <item>C (15&#45;21 Days)</item>
+        <item>D (21&#45;30 Days)</item>
+        <item>E(More Than 30 Days)</item>
+    </string-array>
+    <string-array name="ctsEntries">
+        <item>Select CST</item>
+        <item>2% Against Form C</item>
+        <item>13.5%</item>
+    </string-array>
+    <string-array name="form_type">
+        <item>Select Form Type</item>
+        <item>Form H</item>
+        <item>Form I</item>
+        <item>Form F</item>
+    </string-array>
+    <string-array name="quentity_array">
+        <item>A (>1000 L)</item>
+        <item>B (501 &#45; 1000 L)</item>
+        <item>C (0 &#45; 500 L)</item>
+    </string-array>
+    <string-array name="lead_status">
+        <item>Order received</item>
+        <item>Order on hold</item>
+        <item>Follow up</item>
+        <item>Introductory meet</item>
+        <item>Payment collection</item>
+    </string-array>
+    <string-array name="types_of_business">
+        <item>End User</item>
+        <item>Distributor</item>
+        <item>Dealer</item>
+        <item>Retailer</item>
+        <item>Others</item>
+    </string-array>
+    <string-array name="item_name_array">
+        <item>Select Item</item>
+        <item>grocery</item>
+        <item>Food</item>
+        <item>Cold Drinks</item>
+        <item>Medicines</item>
+        <item>Cloths</item>
+    </string-array>
+    <string-array name="excies_array">
+        <item>Select Excise</item>
+        <item>14%</item>
+        <item>Are-I</item>
+        <item>CT-I</item>
+        <item>CT-III</item>
+    </string-array>
+    <!-- <string-array name="fright_charges">
+         <item>Select Deivery Mode</item>
+         <item>To Pay</item>
+         <item>Paid (Add in invoice)</item>
+         <item>Paid (Free Delivery)</item>
+     </string-array>-->
+    <!--<if change in this map the chnge productSizeMap map in pdfGenerator.java>-->
+    <string-array name="pack_size">
+        <item>CAN</item>
+        <item>CONTAINER</item>
+        <item>BUCKET</item>
+        <item>PAIL</item>
+        <item>BARREL</item>
+    </string-array>
+    <string-array name="automotive_pack_size">
+        <item>CAN</item>
+        <item>BUCKET</item>
+        <item>PAIL</item>
+    </string-array>
+    <string-array name="boxCapacity">
+        <item>20 Pcs/Box</item>
+        <item>16 Pcs/Box</item>
+    </string-array>
+    <string-array name="unit_qty_lub_can">
+        <item>500 ml</item>
+        <item>1 LTR</item>
+        <item>4 LTR</item>
+        <item>5 LTR</item>
+    </string-array>
+    <string-array name="unit_lub_container">
+        <item></item>
+    </string-array>
+    <string-array name="unit_qty_grease_container">
+        <item>500 GRM </item>
+        <item>1 KG </item>
+        <item>2 KG </item>
+        <item>3 KG</item>
+        <item>5 KG</item>
+    </string-array>
+    <string-array name="unit_qty_lub_bucket">
+        <item>7.5 LTR</item>
+        <item>10 LTR</item>
+        <item>15 LTR</item>
+        <item>20 LTR</item>
+    </string-array>
+    <string-array name="unit_qty_grease_bucket">
+        <item>7 KG</item>
+        <item>18 KG</item>
+    </string-array>
+    <string-array name="unit_qty_lub_pails">
+        <item>26 LTR</item>
+        <item>50 LTR</item>
+    </string-array>
+    <string-array name="unit_qty_grease_pails">
+        <item>28 KG</item>
+    </string-array>
+    <string-array name="unit_qty_lub_barrel">
+        <item>210 LTR HDPE</item>
+        <item>210 LTR MS</item>
+        <item>210 LTRS HDPE GENERAL - GREEN</item>
+        <item>210 LTRS HDPE -GENERAL - BLUE</item>
+        <item>210 LTRS HDPE --RECONDITION - RED YELLOW</item>
+        <item>210 LTRS HDPE --MS - ECONOMICAL</item>
+    </string-array>
+    <string-array name="unit_qty_grease_barrel">
+        <item>180 KG HDPE</item>
+        <item>180 KG MS</item>
+        <item>180 LTRS MS --GENERAL</item>
+        <item>180 LTRS HDPE --RECONDITION - RED YELLOW</item>
+        <item>180 LTRS HDPE --MS - ECONOMICAL</item>
+    </string-array>
+    <string-array name="unit_qty_grease_data">
+        <item>0.5 kg</item>
+        <item>1 kg</item>
+        <item>2 kg</item>
+        <item>3 kg</item>
+        <item>5 kg</item>
+        <item>18 kg</item>
+        <item>50 kg</item>
+        <item>180 kg</item>
+    </string-array>
+    <string-array name="grease_can">
+        <item></item>
+    </string-array>
+    <string name="hint_quantity">Quantity (optional)</string>
+    <string name="hint_rate">Rate</string>
+    <string name="hint_description">Description (optional)</string>
+    <string name="hint_subject">Subject*</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <!--<string name="big_footer">Arabian Petroleum Ltd. \nPlot No. 14-B, Morivali MIDC,\nAmbernath (West), Dist. Thane,\nMaharashtra, India.
+        \nPhone: 0251-2395601 (30 Lines)\nwww.arabianpetroleum.co.in</string>-->
+    <!--
+        <string name="big_footer">The Copy Cat Tanzania Ltd: Rkd Plaza\nPlot No. 39A | New Bagamoyo Road Victoria\nP. O. Box 1599, Dar es Salaam Tanzania\nTel: +255 (0) 22 2165555\n+255 768 983 555\nEmail: info.tz@copycatgroup.co.tz\nWebsite: www.copycatgroup.co.tz\n
+        </string>
+    -->
+    <string name="big_footer"> Survey No. 185,Plot No.11 &amp; 20,KIDC.,Village Dheku,Taluka:Khalapur,Dist.:Raigad.\n
+    Off Tel.: +91 22 25394009 Fax:+91 22 2538 1446 | Email:info@markspeciality.com , www.markspeciality.com
+    </string>
+    <string name="internal_storage">Internal storage</string>
+    <string name="nature_type_of_business">Nature/Type of business</string>
+    <string name="expected_volume_per_month_in_kl">Expected Volume(Per month) in KL</string>
+    <string name="sales_call_status">Sales call status:</string>
+    <string name="mom_in_brief">MOM(In brief)</string>
+    <string name="item_name">Item Name</string>
+    <string name="cst">CST</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="preview">Preview</string>
+    <string name="packate_size">Packate Size</string>
+    <string name="view_product">View Product</string>
+    <string name="quantity">Quantity</string>
+    <string name="select_date">Date</string>
+    <string name="add_product">Add Product</string>
+    <string name="select_product">Search Product *</string>
+    <string name="note">Note</string>
+    <string name="complaint_details">Product Complaint details :</string>
+    <string name="payment">Payment *</string>
+    <string name="priority">Priority :</string>
+    <string name="DetailsOfQuery">Details Of Query</string>
+    <string name="cust_contact">Customer Contact :</string>
+    <string name="sending_query">Sending query…</string>
+    <string name="collected_sample">Sample Collected :</string>
+    <string name="requirement">Requirement</string>
+    <string name="remark">Remark :</string>
+    <string name="btn_expense_submit">Submit</string>
+    <string name="btn_complaint_back">Back</string>
+    <string name="daily_expense_toolbar">All Expenses</string>
+    <string name="Expenses_details">Expenses Details</string>
+    <string name="supplier_name">Present Supplier Name :</string>
+    <string name="action">Recommended Action</string>
+    <string name="fetching_query_id">Fetching query id…</string>
+    <string name="applicationOFProduct">Application Of Product :</string>
+    <string name="fetch_queries_progress">Updating query list…</string>
+    <string name="synchronize_database_of_products_now">Synchronize database of products now</string>
+    <string name="sender_mail_id">salesapp@arabianpetroleum.co.in</string>
+    <string name="cust_email">Customer EmailId :</string>
+    <string name="mail_sending_email_id">msl@salessupportapp.com</string>
+    <!--<string name="complaint_email_recipients">akp@arabianpetroleum.co.in,techserv1@arabianpetroleum.co.in,
+    techserv2@arabianpetroleum.co.in,qc1@arabianpetroleum.co.in,sales5@arabianpetroleum.co.in,manan.mehta@arabianpetroleum.co.in</string>-->
+    <string name="no_network_error">No internet available! Please try again.</string>
+    <!--<string name="mail_sending_email_id">dev6@devharshinfotech.com</string>-->
+    <string name="ok">OK</string>
+    <string name="setting">Settings</string>
+    <string name="info_title">Required Attention</string>
+    <string name="info_description">You are not allow to Access this feature please go to setting and give required permissions </string>
+    <string name="all_queries">All Queries</string>
+    <string name="query_details">Query Details</string>
+    <string name="designation">designation</string>
+    <string name="members_title">members_title</string>
+    <string name="product_recommended">Product recommended</string>
+    <string-array name="recommended_action_query">
+        <item>Equivalent oil</item>
+        <item>Return</item>
+        <item>Testing</item>
+        <item>Visit by tech</item>
+        <item>Solution require</item>
+        <item>Other</item>
+    </string-array>
+</resources>
+

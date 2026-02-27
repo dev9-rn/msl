@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="HardcodedText,AlwaysShowAction">
+    <item
+        android:id="@+id/image_menu"
+        android:title="Image"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/video"
+        android:title="Video"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/audio"
+        android:title="Audio"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/document"
+        android:title="Document"
+        app:showAsAction="always" />
+</menu>

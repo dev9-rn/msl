@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#468dbc</color>
+    <color name="colorPrimaryDark">#3578a4</color>
+    <color name="colorMaterilaColor">#468dbc</color>
+    <color name="colorAccent">#3578a4</color>
+    <color name="colorTeal">#468dbc</color>
+    <color name="deep_teal">#468dbc</color>
+    <color name="iron">#CCCCCC</color>
+    <color name="white">#fff</color>
+    <color name="grey">#E4E4E4</color>
+    <color name="grey2">#b3b3b3</color>
+    <color name="grey3">#787878</color>
+    <color name="textColor">#828284</color>
+    <color name="cardBackgroundDiv">#efefef</color>
+    <color name="primaryDarker">#142f60</color>
+    <color name="color_bg">#171a40</color>
+    <color name="color_badge">#ecdb4f</color>
+    <color name="whiteTrans">#003e38</color>
+    <color name="accent">#9E9E9E</color>
+
+    <color name="color_black">#000000</color>
+    <color name="color_black2">#e5000000</color>
+    <color name="primary_text">#2f3339</color>
+    <color name="primary">#142f63</color>
+    <color name="primary_light">#e3e3e3</color>
+    <color name="colorSuccess">#00c853</color>
+    <color name="colorWarning">#ff8a65</color>
+    <color name="darkGray">#616161</color>
+
+
+
+</resources>

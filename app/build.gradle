@@ -1,0 +1,130 @@
+/*buildscript {
+    repositories {
+        maven { url 'https://maven.fabric.io/public' }
+    }
+
+    dependencies {
+        classpath 'io.fabric.tools:gradle:1.+'
+    }
+}*/
+apply plugin: 'com.android.application'
+//apply plugin: 'io.fabric'
+/*
+repositories {
+    maven {url 'https://maven.fabric.io/public'}
+}*/
+
+android {
+    compileSdkVersion 31
+    lintOptions {
+        checkReleaseBuilds false
+    }
+    defaultConfig {
+        applicationId "com.scube.msl"
+        minSdkVersion 23
+        targetSdkVersion 31
+        versionCode 50 //46
+         versionName "3.6" //3.1
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        multiDexEnabled true
+        vectorDrawables.useSupportLibrary = true
+        ndk {
+//            abiFilters 'armeabi-v7a','arm64-v8a','x86','x86_64'
+        }
+    }
+    packagingOptions {
+        exclude 'META-INF/DEPENDENCIES'
+        exclude 'lib/x86/*.so'
+    }
+
+   /* packagingOptions{
+        packagingOptions {
+            exclude 'lib/armeabi-v7a/libvudroid.so'
+            exclude 'lib/x86/libvudroid.so'
+            exclude 'lib/arm64-v8a/libvudroid.so'
+        }
+    }*/
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    dataBinding {
+        enabled = true
+    }
+    dexOptions {
+        jumboMode true
+    }
+    configurations.all {
+        resolutionStrategy.dependencySubstitution {
+            substitute module('org.apache.commons:commons-io:1.3.2') with module('commons-io:commons-io:1.3.2')
+            all*.exclude group: 'com.android.support', module: 'support-v13'
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    //noinspection GradleCompatible
+    implementation 'androidx.appcompat:appcompat:1.0.0'
+    implementation 'com.google.android.material:material:1.0.0'
+    implementation 'com.loopj.android:android-async-http:1.4.9'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.percentlayout:percentlayout:1.0.0'
+    implementation 'androidx.recyclerview:recyclerview:1.0.0'
+    implementation 'com.github.bumptech.glide:glide:3.7.0'
+  //  implementation 'com.itextpdf:itext-pdfa:5.5.8'
+   // implementation 'com.itextpdf:itext-pdfa:5.5.13'
+    implementation 'com.itextpdf:itextg:5.5.10'
+
+
+   // implementation 'com.joanzapata.pdfview:android-pdfview:1.0.4@aar'
+    implementation 'com.github.barteksc:android-pdf-viewer:2.8.2'
+    implementation 'com.squareup.picasso:picasso:2.5.2'
+
+   /* implementation ("com.google.android.libraries.places:places:1.1.0") {
+        exclude group: "com.github.bumptech.glide"
+    }*/
+    implementation 'org.apache.commons:commons-io:1.3.2'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    implementation 'com.facebook.stetho:stetho:1.5.0'
+
+    testImplementation 'junit:junit:4.12'
+    implementation 'com.jaredrummler:material-spinner:1.1.0'
+    implementation 'de.hdodenhof:circleimageview:2.2.0'
+    implementation 'org.jsoup:jsoup:1.8.3'
+    implementation 'androidx.cardview:cardview:1.0.0'
+//    implementation 'androidx.recyclerview:recyclerview:1.0.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'com.squareup.okhttp3:okhttp:3.10.0'
+    implementation 'com.github.ravindu1024:android-keyboardlistener:1.0.0'
+    implementation 'com.github.traex.rippleeffect:library:1.3'
+    implementation 'com.flaviofaria:kenburnsview:1.0.7'
+    implementation 'com.github.developer-shivam:Crescento:1.2.0'
+    implementation 'com.github.takusemba:multisnaprecyclerview:1.3.3'
+    implementation 'com.wdullaer:materialdatetimepicker:3.5.1'
+    implementation 'com.prolificinteractive:material-calendarview:1.4.3'
+    implementation 'io.github.luizgrp.sectionedrecyclerviewadapter:sectionedrecyclerviewadapter:1.0.4'
+
+    implementation 'com.google.firebase:firebase-crash:16.2.1'
+    implementation 'com.google.firebase:firebase-core:20.1.0'
+    implementation 'com.google.firebase:firebase-auth:21.0.2'
+    implementation 'com.google.firebase:firebase-messaging:23.0.1'
+    implementation 'com.google.android.gms:play-services-location:19.0.1'
+    implementation 'com.google.android.gms:play-services-gcm:17.0.0'
+    implementation 'com.google.android.gms:play-services-places:17.0.0'
+    implementation 'com.google.firebase:firebase-crashlytics:18.2.9'
+    implementation 'com.google.firebase:firebase-analytics:20.1.0'
+    implementation "com.google.firebase:firebase-iid:21.1.0"
+    // Add dependency
+    implementation 'com.google.android.play:core:1.10.3'
+}
+apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.firebase.crashlytics'
+googleServices { disableVersionCheck = true }
+//com.google.gms.googleservices.GoogleServicesPlugin.config.disableVersionCheck = true
+
+
+
+

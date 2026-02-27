@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="140dp"
+    android:layout_centerHorizontal="true"
+    android:layout_marginEnd="17dp"
+    android:layout_marginStart="12dp"
+    android:layout_marginTop="12dp"
+    android:layout_toRightOf="@+id/view"
+    android:elevation="10dp">
+<!--
+    <View
+        android:id="@+id/view"
+        android:layout_width="7dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="left"
+        android:background="#a40404" />-->
+
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:card_view="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/ll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="3dp"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/your_layout_id"
+            android:layout_width="match_parent"
+            android:layout_height="25dp">
+
+            <TextView
+                android:id="@+id/moduleTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:fontFamily="sans-serif-smallcaps"
+                android:textColor="@color/color_bg"
+                android:textSize="16dp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginTop="1dp">
+
+            <TextView
+                android:id="@+id/customer_comp_name"
+                android:layout_width="160dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:layout_marginRight="40dp"
+                android:fontFamily="sans-serif-smallcaps"
+                android:maxLines="2"
+                android:textColor="@color/color_bg"
+                android:textSize="15dp" />
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_margin="5dp"
+                android:layout_toRightOf="@+id/customer_comp_name"
+                android:fontFamily="sans-serif-smallcaps"
+                android:gravity="right" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/entry_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:fontFamily="sans-serif-smallcaps" />
+
+        <TextView
+            android:id="@+id/date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/entry_number"
+            android:layout_margin="5dp"
+            android:fontFamily="sans-serif-smallcaps"
+            android:textColor="#ed6c69"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/noEntries"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-smallcaps"
+        android:text="Plese Go And Sync"
+        android:textSize="25dp"
+        android:visibility="gone" />
+
+</androidx.cardview.widget.CardView>

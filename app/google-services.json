@@ -1,0 +1,462 @@
+{
+  "project_info": {
+    "project_number": "344173671788",
+    "firebase_url": "https://sales-support-9bf6c.firebaseio.com",
+    "project_id": "sales-support-9bf6c",
+    "storage_bucket": "sales-support-9bf6c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:9acc5c7ca48b1db1",
+        "android_client_info": {
+          "package_name": "com.scube.dev6.apl_sales_support"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-md3g7nnng727m3kp08u5g07mvkkr2em0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.scube.dev6.apl_sales_support",
+            "certificate_hash": "5c563e6c235c3498ff4be84bce5b11504184585f"
+          }
+        },
+        {
+          "client_id": "344173671788-qv3ikbeiq8mno38fmo044tnv6dd9va17.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.scube.dev6.apl_sales_support",
+            "certificate_hash": "3327cdbca27b699b5b5fb69f8a5a036528658dbd"
+          }
+        },
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:20ca9ec692f84617",
+        "android_client_info": {
+          "package_name": "com.scube.dev6.salessupport"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:31b58a7afdb59d29",
+        "android_client_info": {
+          "package_name": "com.scube.dev6.salessupport_ap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:002351c75716b29c",
+        "android_client_info": {
+          "package_name": "com.scube.msl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:a548084d6f616cbe",
+        "android_client_info": {
+          "package_name": "com.scube.msl.salesSupport"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:61b428879019fa6f",
+        "android_client_info": {
+          "package_name": "com.scube.ssa.copycat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:65a7acdcc4da53ad",
+        "android_client_info": {
+          "package_name": "com.scube.ssa.toppan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:63d9fed1d5ce88a0",
+        "android_client_info": {
+          "package_name": "ecom.test.com.nablsalesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:b507dd6721f76be5",
+        "android_client_info": {
+          "package_name": "in.net.scube.com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:9106784bf7f81540",
+        "android_client_info": {
+          "package_name": "in.net.scube.setuprinters"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:006503d0c02022fa",
+        "android_client_info": {
+          "package_name": "scube.com.adcare"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:54ea643e075dea68",
+        "android_client_info": {
+          "package_name": "scube.com.msl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:aa1674efa78b6dfb",
+        "android_client_info": {
+          "package_name": "scube.com.tahumadistributors"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:25c6ef8e5a8b7794",
+        "android_client_info": {
+          "package_name": "scubesalesapp.scube.com.scubesalesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344173671788:android:16e0e0b1d31afa40",
+        "android_client_info": {
+          "package_name": "scubesalessupportapp.scube.com.scubesalesapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "344173671788-nl5jccqn42kfpb3l11ej54i1jeh9k75l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA223ZUqOvNbC8lck50wxXASzqb9FlxXLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "344173671788-spns17tgjp3cq371l2u025knasicl67n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context="com.scube.msl.activities.ViewQueryActivity">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbarComplaints"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+            app:title="@string/query_details" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorPrimary"
+            android:paddingBottom="16dp"
+            android:paddingStart="16dp">
+
+            <TextView
+                android:id="@+id/query_id_header"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:paddingTop="12dp"
+                android:text="Query Id : "
+                android:textColor="@color/white"
+                android:textSize="14dp" />
+
+            <TextView
+                android:id="@+id/query_id_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_toEndOf="@+id/query_id_header"
+                android:layout_toRightOf="@+id/query_id_header"
+                android:text="Query Id"
+                android:textColor="@color/white"
+                android:textSize="18dp" />
+
+            <TextView
+                android:id="@+id/customer_name_header"
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/query_id_header"
+                android:layout_marginTop="8dp"
+                android:text="Cust name :"
+                android:textColor="@color/white"
+                android:textSize="14dp" />
+
+            <TextView
+                android:id="@+id/customer_name_tv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignTop="@+id/customer_name_header"
+                android:layout_toRightOf="@+id/customer_name_header"
+                android:paddingEnd="16dp"
+                android:text="Customer name"
+                android:textColor="@color/white"
+                android:textSize="24dp" />
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/grey"
+            >
+
+            <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:tools="http://schemas.android.com/tools"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                tools:context="com.scube.dev6.apl_sales_support.activities.ViewQueryActivity">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:id="@+id/product_Details_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/query_details"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/customer_email_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:text="@string/cust_email"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/customer_email_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:layout_toRightOf="@+id/customer_email_header"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/customer_contact_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cust_contact"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/customer_contact_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:id="@+id/product_complaint_details_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/DetailsOfQuery"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/priority_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:text="@string/priority"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/priority_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/detailsOfQuery_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/DetailsOfQuery"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/detailsOfQuery_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/application_Of_Product_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/applicationOFProduct"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/application_Of_Product_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <ImageView
+                            android:id="@+id/iv"
+                            android:layout_width="200dp"
+                            android:layout_height="200dp"
+                            android:scaleType="fitXY" />
+
+                        <TextView
+                            android:id="@+id/sample_collected_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/iv"
+                            android:layout_marginTop="16dp"
+                            android:text="@string/collected_sample"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/sample_collected_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/requirement_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/requirement"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/requirement_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/supplier_name_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/supplier_name"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/supplier_name_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/action_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/action"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/action_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/remark_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/remark"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/remark_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/color_black"
+                            android:textSize="16dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="12dp">
+
+                        <TextView
+                            android:id="@+id/resolution_header"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="Resolution details :"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="20dp" />
+
+                        <TextView
+                            android:id="@+id/res_status_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/resolution_header"
+                            android:layout_marginTop="16dp"
+                            android:text="Status :"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/res_status_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/res_action_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Action taken :"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/res_action_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/attachment_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Attachments :"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/attachment_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="16dp"
+                            android:autoLink="all"
+                            android:textSize="16dp" />
+
+                        <TextView
+                            android:id="@+id/update_date_header"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Last updated :"
+                            android:textColor="@color/colorTeal"
+                            android:textSize="12dp" />
+
+                        <TextView
+                            android:id="@+id/update_date_tv"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textSize="16dp" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</layout>

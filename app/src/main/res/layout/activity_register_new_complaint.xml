@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/grey"
+        android:orientation="vertical"
+        tools:context="com.scube.msl.activities.RegisterNewComplaintActivity">
+
+        <include
+            android:id="@+id/includeToolbar"
+            layout="@layout/toolbar" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <include
+                    android:id="@+id/include_form_part_one"
+                    layout="@layout/complaint_form_part_one"
+                    android:animateLayoutChanges="true" />
+
+                <include
+                    android:id="@+id/include_form_part_two"
+                    layout="@layout/complaint_form_part_two"
+                    android:animateLayoutChanges="true" />
+
+                <ImageView
+                    android:id="@+id/expanded_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="description_zoom_touch_close"
+                    android:visibility="invisible" />
+            </RelativeLayout>
+        </ScrollView>
+    </LinearLayout>
+</layout>

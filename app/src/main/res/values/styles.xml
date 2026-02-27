@@ -1,0 +1,77 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">#468dbc</item>
+        <item name="colorPrimaryDark">#3578a4</item>
+        <item name="colorAccent">#3578a4</item>
+        <item name="colorButtonNormal">#468dbc</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+    <style name="TextAppearance.MyCustomDay" parent="android:TextAppearance.DeviceDefault.Small">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/my_custom_day_color</item>
+    </style>
+    <style name="MyAlertDialogStyle" parent="Theme.AppCompat.Light.Dialog.Alert">
+
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowBackground">@color/colorAccent</item>
+    </style>
+    <style name="TextAppearance.MyCustomMonth" parent="android:TextAppearance.DeviceDefault.Small">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/my_custom_day_color</item>
+    </style>
+
+    <style name="TextAppearance.MyCustomWeek" parent="android:TextAppearance.DeviceDefault.Small">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/my_custom_day_color</item>
+    </style>
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="activated" parent="AppTheme">
+        <item name="android:background">?android:attr/activatedBackgroundIndicator</item>
+    </style>
+
+    <style name="LoginTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#468dbc</item>
+        <item name="colorPrimaryDark">#3578a4</item>
+        <item name="colorAccent">#3578a4</item>
+        <item name="colorControlNormal">@color/iron</item>
+        <item name="colorControlActivated">#468dbc</item>
+        <item name="colorControlHighlight">#468dbc</item>
+        <item name="android:textColorHint">@color/iron</item>
+        <item name="colorButtonNormal">#468dbc</item>
+    </style>
+
+    <style name="editTextMedium" parent="@android:style/TextAppearance.Widget.EditText">
+        <item name="android:textStyle">normal</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:editTextBackground">@color/colorMaterilaColor</item>
+        <item name="android:textColor">@color/primary_text</item>
+        <item name="android:paddingTop">@dimen/space_medium</item>
+        <item name="android:paddingLeft">@dimen/space_medium</item>
+        <item name="android:paddingBottom">@dimen/space</item>
+        <item name="android:textSize">@dimen/regular_text_heading</item>
+    </style>
+
+    <style name="MyDialogTheme" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <!--buttons color-->
+        <item name="colorAccent">#3578a4</item>
+        <!--title and message color-->
+        <item name="android:textColorPrimary">@android:color/white</item>
+        <!--dialog background-->
+        <item name="android:windowBackground">@drawable/background_dialog</item>
+    </style>
+
+    <style name="AppCompatAlertDialogStyle" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="colorAccent">#040404</item>
+        <item name="android:textColorPrimary">#040404</item>
+        <item name="android:background">#fcfdfe</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+</resources>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/content"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="@color/colorAccent"
+    app:cardCornerRadius="24dp">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/icon"
+            android:layout_centerHorizontal="true"
+            android:elevation="1dp"
+            android:gravity="center_horizontal"
+            android:text="Mark Speciality "
+            android:textColor="@color/white"
+            android:textSize="24dp" />
+
+        <TextView
+            android:id="@+id/subtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="4dp"
+            android:elevation="1dp"
+            android:text="Limited"
+            android:textColor="@color/white"
+            android:textSize="16dp" />
+
+        <EditText
+            android:id="@+id/login"
+            android:layout_width="320dp"
+            android:layout_height="48dp"
+            android:layout_below="@id/subtitle"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/custom_edit_text"
+            android:backgroundTint="@color/whiteTrans"
+            android:elevation="1dp"
+            android:hint="Login"
+            android:inputType="textNoSuggestions"
+            android:padding="5dip"
+            android:paddingLeft="16dp"
+            android:paddingStart="16dp"
+            android:singleLine="true"
+            android:textColor="@color/white"
+            android:textColorHint="@color/whiteTrans" />
+
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="320dp"
+            android:layout_height="48dp"
+            android:layout_below="@id/login"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/custom_edit_text"
+            android:backgroundTint="@color/whiteTrans"
+            android:drawablePadding="4dp"
+            android:elevation="1dp"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="5dip"
+            android:paddingLeft="16dp"
+            android:paddingStart="16dp"
+            android:textColor="@color/white"
+            android:textColorHint="@color/whiteTrans" />
+
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="320dp"
+            android:layout_height="48dp"
+            android:layout_below="@id/password"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/bg_login"
+            android:text="Login"
+            android:textColor="@color/colorAccent" />
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

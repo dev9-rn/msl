@@ -1,0 +1,10 @@
+<CheckedTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/text1"
+    style="@style/android:TextAppearance.Widget.TextView.SpinnerItem"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="@dimen/activity_horizontal_margin_half"
+    android:ellipsize="marquee"
+    android:text="@string/action_search"
+    android:background="@drawable/spinner_item_background"
+    android:singleLine="true" />

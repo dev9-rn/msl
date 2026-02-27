@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!--<View
+        android:layout_width="match_parent"
+        android:layout_height="128dp"
+        android:background="#468dbc" />-->
+
+    <include layout="@layout/dashtoolbar" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+      <!--  <android.support.v4.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="56dp">-->
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/progressRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="56dp"
+                android:nestedScrollingEnabled="false"
+                android:paddingLeft="12dp" />
+        <!--</android.support.v4.widget.NestedScrollView>-->
+
+        <androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp">
+
+            <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <com.takusemba.multisnaprecyclerview.MultiSnapRecyclerView
+                    android:id="@+id/activityRecyclerview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingLeft="12dp"
+                    app:msrv_gravity="center"
+                    android:layout_marginTop="5dp"
+                    app:msrv_ms_per_inch="@dimen/low_speed"
+                    app:msrv_snap_count="2" />
+
+                <com.takusemba.multisnaprecyclerview.MultiSnapRecyclerView
+                    android:id="@+id/activityRecyclerview1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:layout_gravity="center_vertical"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingLeft="12dp"
+                    app:msrv_gravity="center"
+                    app:msrv_ms_per_inch="@dimen/low_speed"
+                    app:msrv_snap_count="2" />
+
+                <com.takusemba.multisnaprecyclerview.MultiSnapRecyclerView
+                    android:id="@+id/activityRecyclerview2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingLeft="12dp"
+                    android:layout_marginTop="5dp"
+                    app:msrv_gravity="center"
+                    app:msrv_ms_per_inch="@dimen/low_speed"
+                    app:msrv_snap_count="2" />
+
+                <com.takusemba.multisnaprecyclerview.MultiSnapRecyclerView
+                    android:id="@+id/activityRecyclerview3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:nestedScrollingEnabled="false"
+                    android:layout_marginTop="5dp"
+                    android:paddingLeft="12dp"
+                    app:msrv_gravity="center"
+                    app:msrv_ms_per_inch="@dimen/low_speed"
+                    app:msrv_snap_count="2" />
+
+                <com.takusemba.multisnaprecyclerview.MultiSnapRecyclerView
+                    android:id="@+id/activityRecyclerview4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingLeft="12dp"
+                    android:layout_marginTop="5dp"
+                    app:msrv_gravity="center"
+                    app:msrv_ms_per_inch="@dimen/low_speed"
+                    app:msrv_snap_count="2" />
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</RelativeLayout>
